@@ -1,16 +1,35 @@
-## Hi there 👋
+# hey, i'm lado 👋
 
-<!--
-**userchrispo/userchrispo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+third-year CS student at Wilfrid Laurier 📍 Waterloo, Ontario
 
-Here are some ideas to get you started:
+got into coding through Minecraft and Roblox games as a kid. nowadays i build data pipelines, web apps, and whatever else catches my interest. i like writing code that solves actual problems, not just tutorial projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+currently looking for a Fall 2026 12-16 month co-op placement ☕
+
+## 🔨 what i've been building
+
+**[ScholarMatch](https://github.com/userchrispo/ScholarMatch)** -- scrapes Ontario scholarships, cleans the data with Pandas, and scores them against your profile with a NumPy engine. Custom merge sort ranking + Matplotlib charts. Python.
+
+**[Soccer-Analyzer](https://github.com/userchrispo/Soccer-Analyzer)** -- crunches a decade of Premier League match data (2010-2021) to rank teams and surface stats like possession, shots on target, fouls. C++.
+
+**[ClientSync](https://github.com/userchrispo/ClientSync)** -- client management web app. JavaScript.
+
+**[Covid19-Trends](https://github.com/userchrispo/Covid19-Trends)** -- interactive charts tracking COVID trends across five countries, 2020-2024. Python.
+
+## 🏆 hackathons
+
+**Pitch Ready** -- web app that gives you real-time AI feedback on presentations. Tracks eye contact, pacing, filler words through your webcam, then generates a report.
+
+**Talks AI** -- AI-powered cash flow engine for small businesses. Simulates "what-if" scenarios so owners can plan for rough patches before they hit.
+
+## 🛠 tools i use
+
+`Python` `C++` `JavaScript` `TypeScript` `SQL` `HTML/CSS` `Pandas` `NumPy` `Matplotlib` `Flask` `Git`
+
+## ⚽ outside of code
+
+Arsenal fan (pain) and big on anime (One Piece, HxH, AoT)
+
+## 🔗 links
+
+[ladologga.xyz](http://ladologga.xyz) · [linkedin](https://www.linkedin.com/in/ladologga) · [x](https://x.com/userchrispo)
