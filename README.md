@@ -4,7 +4,7 @@ third-year CS student at Wilfrid Laurier 📍 Waterloo, Ontario
 
 got into coding through Minecraft and Roblox games as a kid. nowadays i build data pipelines, web apps, and whatever else catches my interest. i like writing code that solves actual problems, not just tutorial projects.
 
-currently looking for a Fall 2026 12-16 month co-op placement ☕
+currently working on **[Screenie](https://screenie-web.vercel.app/)**☕
 
 ## 🔨 what i've been building
 
