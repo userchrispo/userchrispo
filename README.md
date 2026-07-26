@@ -28,7 +28,7 @@ currently working on **[Screenie](https://screenie-web.vercel.app/)**☕
 
 ## ⚽ outside of code
 
-Arsenal fan (pain) and big on anime (One Piece, HxH, AoT)
+Arsenal fan and big on anime (One Piece, HxH, AoT)
 
 ## 🔗 links
 
